@@ -1,0 +1,46 @@
+import { MenuBar } from "@/components/quickbooks/MenuBar";
+import { Toolbar } from "@/components/quickbooks/Toolbar";
+import { NavigatorPanel } from "@/components/quickbooks/NavigatorPanel";
+import { navSections, operationsItems } from "@/data/quickbooks-nav";
+
+const Index = () => {
+  return (
+    <div className="min-h-screen bg-background">
+      <div className="flex items-center gap-2 px-3 py-1 bg-card border-b border-border">
+        <div className="w-6 h-6 rounded bg-primary flex items-center justify-center text-white text-xs font-bold">
+          QB
+        </div>
+        <span className="text-sm font-semibold">QuickBooks Desktop Point of Sale 19.0</span>
+        <div className="ml-auto flex items-center gap-2">
+          <button className="px-2 py-1 hover:bg-accent rounded text-sm">_</button>
+          <button className="px-2 py-1 hover:bg-accent rounded text-sm">□</button>
+          <button className="px-2 py-1 hover:bg-accent rounded text-sm">✕</button>
+        </div>
+      </div>
+
+      <MenuBar />
+      <Toolbar />
+
+      <NavigatorPanel sections={navSections} operationsItems={operationsItems} />
+
+      <div className="fixed bottom-0 left-0 right-0 bg-card border-t border-border px-4 py-2 flex items-center justify-between">
+        <div className="flex items-center gap-4">
+          <button className="text-sm text-blue-600 hover:underline flex items-center gap-1">
+            🎨 Customize
+          </button>
+        </div>
+        <div className="flex items-center gap-4">
+          <button className="text-sm text-muted-foreground hover:text-foreground flex items-center gap-1">
+            ⊟ Minimize
+          </button>
+          <span className="text-sm text-muted-foreground">No messages</span>
+          <button className="text-sm text-muted-foreground hover:text-foreground">
+            Minimize ⊟
+          </button>
+        </div>
+      </div>
+    </div>
+  );
+};
+
+export default Index;

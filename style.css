@@ -1,0 +1,92 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: #f4f4f4;
+}
+
+.menu-bar {
+  display: flex;
+  justify-content: space-between;
+  background: #222;
+  padding: 10px;
+  color: white;
+}
+
+.menu-item {
+  margin-right: 15px;
+  cursor: pointer;
+}
+
+.search-box {
+  padding: 5px;
+  border-radius: 4px;
+  border: none;
+}
+
+.toolbar {
+  background: #444;
+  padding: 8px;
+  color: white;
+}
+
+.toolbar button, .toolbar select {
+  margin-right: 10px;
+  padding: 5px 10px;
+}
+
+.app-layout {
+  display: flex;
+}
+
+.sidebar {
+  width: 220px;
+  background: #333;
+  color: white;
+  padding: 10px;
+}
+
+.section-title {
+  font-weight: bold;
+  margin-top: 20px;
+}
+
+.icon-grid button {
+  width: 100%;
+  margin: 5px 0;
+  padding: 8px;
+  background: #555;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.icon-grid button:hover {
+  background: #777;
+}
+
+.right-panel {
+  flex: 1;
+  padding: 20px;
+  background: white;
+}
+
+.item-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 15px;
+}
+
+.item-table th, .item-table td {
+  border: 1px solid #ccc;
+  padding: 8px;
+  text-align: left;
+}
+
+.item-form {
+  display: flex;
+  gap: 10px;
+}
+
+.item-form input, .item-form button {
+  padding: 8px;
+}
